@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PROJECT 17 – Intelligent Smart Lighting System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Segoe UI", sans-serif;
+}
+
+/* BOOT SCREEN */
+#boot{
+  position:fixed;
+  inset:0;
+  background:#000;
+  color:#00ffcc;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:9999;
+}
+.cursor{ animation:blink 1s infinite; }
+@keyframes blink{50%{opacity:0;}}
+
+/* BODY */
+body{
+  background:#0c0c0c;
+  color:#eaeaea;
+  line-height:1.7;
+  display:none;
+}
+
+/* HERO */
+.hero{
+  position:relative;
+  height:100vh;
+  overflow:hidden;
+}
+.hero video{
+  position:absolute;
+  top:50%; left:50%;
+  transform:translate(-50%,-50%);
+  min-width:100%; min-height:100%;
+  object-fit:cover;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.7);
+}
+.hero-content{
+  position:relative;
+  z-index:1;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+.hero-content h1{ font-size:3rem; color:#00ffcc; }
+.hero-content p{ font-size:1.3rem; margin-top:10px; }
+
+/* SECTIONS */
+section{
+  padding:70px 10%;
+  border-bottom:1px solid #222;
+}
+h2{ color:#00ffcc; margin-bottom:20px; }
+
+.card{
+  background:#141414;
+  padding:30px;
+  border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,255,204,0.08);
+}
+
+ul{ padding-left:20px; }
+li{ margin-bottom:8px; }
+
+pre{
+  background:#000;
+  padding:20px;
+  overflow-x:auto;
+  border-radius:10px;
+  margin-top:15px;
+  color:#00ffcc;
+}
+
+/* TABLE */
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:15px;
+}
+th,td{
+  border:1px solid #333;
+  padding:10px;
+  text-align:center;
+}
+th{
+  background:#00ffcc;
+  color:#000;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  background:#000;
+  color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<!-- BOOT -->
+<div id="boot">
+  <div id="bootText">Initializing PROJECT 17 <span class="cursor">_</span></div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="ai based.mp4">
+  </video>
+  <div class="hero-content">
+    <h1>PROJECT 17</h1>
+    <p>Intelligent Smart Lighting System</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section>
+  <div class="card">
+    <h2>About the Project</h2>
+    <p>
+      <b>PROJECT 17</b> is an AI-based smart lighting system developed to reduce
+      electricity wastage by automating light control using motion detection,
+      time awareness, and intelligent decision-making.
+    </p>
+    <p>
+      The system eliminates manual switching and adapts to user behavior,
+      ensuring lights operate only when required. It demonstrates the practical
+      application of artificial intelligence in everyday infrastructure.
+    </p>
+  </div>
+</section>
+
+<!-- ABSTRACT -->
+<section>
+  <div class="card">
+    <h2>Abstract</h2>
+    <p>
+      This project presents an intelligent lighting system that integrates
+      sensors, microcontrollers, and AI logic to optimize energy usage.
+      It improves user comfort while supporting sustainability.
+    </p>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section>
+  <div class="card">
+    <h2>Problem Statement</h2>
+    <p>
+      Conventional lighting systems rely on manual operation, leading to
+      unnecessary energy consumption and increased electricity costs.
+    </p>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section>
+  <div class="card">
+    <h2>Existing vs Proposed System</h2>
+    <table>
+      <tr><th>Feature</th><th>Traditional</th><th>PROJECT 17</th></tr>
+      <tr><td>Automation</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Motion Detection</td><td>No</td><td>Yes</td></tr>
+      <tr><td>AI Learning</td><td>No</td><td>Yes</td></tr>
+      <tr><td>Energy Saving</td><td>Low</td><td>High</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ARCHITECTURE -->
+<section>
+  <div class="card">
+    <h2>System Architecture</h2>
+    <p>PIR Sensor → ESP32 → AI Logic → Relay → Light</p>
+  </div>
+</section>
+
+<!-- WORKING -->
+<section>
+  <div class="card">
+    <h2>Working Principle</h2>
+    <ul>
+      <li>Motion detected using PIR sensor</li>
+      <li>Time evaluated using RTC</li>
+      <li>AI logic makes decision</li>
+      <li>Relay controls light</li>
+    </ul>
+  </div>
+</section>
+
+<!-- HARDWARE -->
+<section>
+  <div class="card">
+    <h2>Hardware Components</h2>
+    <ul>
+      <li>ESP32 Microcontroller</li>
+      <li>PIR Motion Sensor</li>
+      <li>RTC Module</li>
+      <li>Relay Module</li>
+      <li>LED Bulb</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SOFTWARE -->
+<section>
+  <div class="card">
+    <h2>Software Tools</h2>
+    <ul>
+      <li>Arduino IDE</li>
+      <li>Embedded C/C++</li>
+      <li>Python (AI logic)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SOURCE CODE -->
+<section>
+  <div class="card">
+    <h2>ESP32 Source Code</h2>
+<pre><code>
+#define PIR 14
+#define RELAY 26
+unsigned long lastMotion=0;
+
+void setup(){
+  pinMode(PIR,INPUT);
+  pinMode(RELAY,OUTPUT);
+}
+void loop(){
+  if(digitalRead(PIR)){
+    digitalWrite(RELAY,HIGH);
+    lastMotion=millis();
+  }
+  if(millis()-lastMotion>300000){
+    digitalWrite(RELAY,LOW);
+  }
+}
+</code></pre>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>AI Decision Logic</h2>
+<pre><code>
+IF motion detected AND time is night → Light ON
+IF no motion for X minutes → Light OFF
+IF frequent usage → Reduce delay
+ELSE → Increase delay
+</code></pre>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>Python AI Logic</h2>
+<pre><code>
+def predict_usage(data):
+    avg=sum(data)/len(data)
+    if avg>20:
+        return "High Usage"
+    return "Low Usage"
+</code></pre>
+  </div>
+</section>
+
+<!-- FUTURE -->
+<section>
+  <div class="card">
+    <h2>Future Scope</h2>
+    <ul>
+      <li>Mobile App Control</li>
+      <li>Voice Assistants</li>
+      <li>Solar Integration</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONCLUSION -->
+<section>
+  <div class="card">
+    <h2>Conclusion</h2>
+    <p>
+      PROJECT 17 proves that artificial intelligence can significantly improve
+      energy efficiency and comfort in lighting systems.
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2026 | PROJECT 17  – Smart Lighting Project
+</footer>
+
+<script>
+const lines=[
+"Initializing PROJECT 17...",
+"Loading Sensors...",
+"Connecting ESP32...",
+"System Ready ✔"
+];
+let i=0;
+const t=document.getElementById("bootText");
+function boot(){
+  if(i<lines.length){
+    t.innerHTML=lines[i]+'<span class="cursor">_</span>';
+    i++; setTimeout(boot,900);
+  }else{
+    document.getElementById("boot").style.display="none";
+    document.body.style.display="block";
+  }
+}
+boot();
+</script>
+
+</body>
+</html>
